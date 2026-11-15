@@ -15,6 +15,7 @@
 - [x] Update segment display/copy; 49 contract/regression tests passed and mocked browser form-to-PNR/copy flow verified with no runtime errors. No real booking created; real authenticated/provider flow remains unverified.
 
 # Mail care monitoring
-- [ ] Inspect existing tables and secure Admin-only read access without changing worker behavior or table structure.
-- [ ] Add Dashboard card, queue/report filters, pagination, details, scoped statistics/charts and CSV export.
-- [ ] Verify rules, actual database read/count queries and browser states; authenticated live checks depend on external Supabase session availability.
+- [x] Inspect existing tables and apply only Admin SELECT policies; no table structure, data, worker or scheduler changes.
+- [x] Add Dashboard card, queue/report filters, pagination, details, scoped statistics/charts and CSV export.
+- [x] Verify 14 rules/transport tests and 14 promo regressions; actual SQL page/filter/count reads show 92 sent and one duplicate in the default Vietnam 30-day window. Mock browser checks cover navigation, details, export, filters, 15-second queue refresh, mobile and ordinary-user guard; build OK.
+- [ ] Authenticated live UI read-back blocked by external unmanaged Supabase: no Admin session available; real SQL reads and mock UI checks completed.

@@ -1,0 +1,2 @@
+CREATE POLICY "Admins read mail care queue" ON public.mail_queue_care FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin'::public.app_role));
+CREATE POLICY "Admins read mail care history" ON public.mail_queue_care_log FOR SELECT TO authenticated USING (public.has_role(auth.uid(), 'admin'::public.app_role));
