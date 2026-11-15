@@ -13,3 +13,8 @@
 - [x] Switch OW/RT/MD searches to V5 and preserve all direction segments.
 - [x] Use booking-v3 for selected OW/RT itineraries with delivery contacts and id_f2.
 - [x] Update segment display/copy; 49 contract/regression tests passed and mocked browser form-to-PNR/copy flow verified with no runtime errors. No real booking created; real authenticated/provider flow remains unverified.
+
+# Mail care monitoring
+- [ ] Inspect existing tables and secure Admin-only read access without changing worker behavior or table structure.
+- [ ] Add Dashboard card, queue/report filters, pagination, details, scoped statistics/charts and CSV export.
+- [ ] Verify rules, actual database read/count queries and browser states; authenticated live checks depend on external Supabase session availability.
