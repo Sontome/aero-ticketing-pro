@@ -161,6 +161,42 @@ export type Database = {
         }
         Relationships: []
       }
+      fix_1a_logs: {
+        Row: {
+          created_at: string
+          event_type: string
+          http_status: number | null
+          id: string
+          message: string | null
+          pnr: string | null
+          response: Json | null
+          status: string
+          triggered_by: string | null
+        }
+        Insert: {
+          created_at?: string
+          event_type: string
+          http_status?: number | null
+          id?: string
+          message?: string | null
+          pnr?: string | null
+          response?: Json | null
+          status: string
+          triggered_by?: string | null
+        }
+        Update: {
+          created_at?: string
+          event_type?: string
+          http_status?: number | null
+          id?: string
+          message?: string | null
+          pnr?: string | null
+          response?: Json | null
+          status?: string
+          triggered_by?: string | null
+        }
+        Relationships: []
+      }
       flight_change_email: {
         Row: {
           body_html: string | null
@@ -1795,6 +1831,7 @@ export type Database = {
             Returns: Json
           }
       delete_old_reprice: { Args: never; Returns: undefined }
+      get_fix_1a_state: { Args: never; Returns: Json }
       get_not_ready_latest_kakanoti_apiapp: {
         Args: never
         Returns: {
@@ -2201,6 +2238,7 @@ export type Database = {
         Returns: boolean
       }
       run_add_email_ape_sun_worker: { Args: never; Returns: undefined }
+      start_fix_1a: { Args: never; Returns: Json }
       sync_kakanoti_phone_sent: { Args: never; Returns: undefined }
       sync_reprice_issue_logs: { Args: never; Returns: number }
       update_kakanoti_row_sent: { Args: never; Returns: number }
